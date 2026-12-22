@@ -1,0 +1,29 @@
+﻿Kamera Kilidi: third-party software notices / üçüncü taraf yazılım bildirimleri
+
+Kamera Kilidi includes the open source components below, unchanged. Each is licensed under its own terms, which
+are not limited by the Kamera Kilidi license. The full license texts are at the links given.
+Kamera Kilidi aşağıdaki açık kaynak bileşenleri değiştirmeden içerir; her biri kendi lisansına tabidir ve Kamera
+Kilidi lisansı bu hakları kısıtlamaz. Lisans metinlerinin tamamı verilen bağlantılardadır.
+
+- Python 3.12: Python Software Foundation License. https://docs.python.org/3/license.html
+- Tcl/Tk 8.6 (tkinter): Tcl/Tk License (BSD-style). https://www.tcl.tk/software/tcltk/license.html
+- OpenSSL 3: Apache License 2.0. https://www.openssl.org/source/license.html
+- libffi: MIT License. https://github.com/libffi/libffi/blob/master/LICENSE
+- OpenCV (opencv-python): Apache License 2.0. https://github.com/opencv/opencv/blob/4.x/LICENSE
+  and https://github.com/opencv/opencv-python/blob/4.x/LICENSE.txt
+- FFmpeg (opencv_videoio_ffmpeg DLL, built and shipped by the OpenCV project): GNU Lesser General Public License
+  2.1 or later. https://www.ffmpeg.org/legal.html. Source code: https://ffmpeg.org/download.html and
+  https://github.com/opencv/opencv_3rdparty/tree/ffmpeg/master. The DLL is a separate, unmodified file in the
+  installation folder (cv2\opencv_videoio_ffmpeg*.dll) and may be replaced with a compatible build.
+- NumPy: BSD 3-Clause License. https://github.com/numpy/numpy/blob/main/LICENSE.txt
+- OpenBLAS (bundled with NumPy): BSD 3-Clause License. https://github.com/OpenMathLib/OpenBLAS/blob/develop/LICENSE
+- Pillow and the image libraries it includes: MIT-CMU License. https://github.com/python-pillow/Pillow/blob/main/LICENSE
+- psutil: BSD 3-Clause License. https://github.com/giampaolo/psutil/blob/master/LICENSE
+- PyYAML: MIT License. https://github.com/yaml/pyyaml/blob/main/LICENSE
+- PyInstaller bootloader: GNU GPL 2.0 with the PyInstaller bootloader exception, which allows distributing
+  programs built with it under any license. https://github.com/pyinstaller/pyinstaller/blob/develop/COPYING.txt
+- YuNet face detection model (face_detection_yunet_2023mar.onnx, OpenCV Zoo): MIT License.
+  https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+- SFace face recognition model (face_recognition_sface_2021dec.onnx, OpenCV Zoo): Apache License 2.0.
+  https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface
+- Microsoft Visual C++ Runtime: redistributed under the Microsoft Visual Studio redistribution terms.

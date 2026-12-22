@@ -1,0 +1,85 @@
+﻿Kamera Kilidi: End User License Agreement / Son Kullanıcı Lisans Sözleşmesi
+Copyright (c) 2026 casapiedragumusluk-sys. All rights reserved. Tüm hakları saklıdır.
+
+=== ENGLISH ===
+
+By installing or using Kamera Kilidi (the "Software") you agree to this agreement. If you do not agree, do not
+install or use it.
+
+1. License. You may install and use the Software on computers you own or control. The free version may be used
+   free of charge. The full version features are unlocked with a license code bought from the author. A license
+   code is personal: it is issued in the buyer's name and may be used only on the buyer's own computers.
+
+2. Restrictions. You may not:
+   a) copy, distribute, publish, rent, sell or sublicense the Software or a license code, except installing it as
+      allowed in section 1;
+   b) modify, translate, decompile, disassemble or reverse engineer the Software, or create derivative works,
+      except where applicable law expressly allows it despite this restriction;
+   c) remove, disable or work around the license check or any protection of the Software;
+   d) remove or change copyright or license notices.
+
+3. Ownership. The Software is licensed, not sold. The author keeps all rights not expressly granted here.
+
+4. Third-party components. The Software includes open source components licensed under their own terms, listed in
+   THIRD_PARTY_NOTICES.txt. This agreement does not limit your rights under those licenses.
+
+5. Privacy. See PRIVACY.md: https://github.com/casapiedragumusluk-sys/kamera-kilit/blob/main/PRIVACY.md
+
+6. Your responsibility. The Software photographs and films people who use your computer. You are responsible for
+   using it in line with the laws where you live.
+
+7. No warranty. The Software is provided "as is", without warranty of any kind, express or implied, including
+   fitness for a particular purpose. It does not guarantee that a computer or its data are safe.
+
+8. Limitation of liability. To the extent the law allows, the author is not liable for any damages arising from the
+   use of, or inability to use, the Software. Where liability cannot be excluded, it is limited to the price you paid
+   for the license. Rights that consumer law gives you cannot be limited by this agreement.
+
+9. Termination. This license ends automatically if you breach it. You must then stop using and delete the Software.
+
+10. Earlier versions. Versions up to and including 1.4.0 were published under the MIT License, which still applies
+    to copies of those versions. This agreement applies to version 2.0.0 and later.
+
+11. Law. This agreement is governed by the laws of the Republic of Türkiye.
+
+=== TÜRKÇE ===
+
+Kamera Kilidi'ni ("Yazılım") kurarak ya da kullanarak bu sözleşmeyi kabul etmiş olursunuz. Kabul etmiyorsanız
+Yazılımı kurmayın ve kullanmayın.
+
+1. Lisans. Yazılımı sahibi olduğunuz ya da kullanımınızda olan bilgisayarlara kurup kullanabilirsiniz. Ücretsiz sürüm
+   ücretsiz kullanılabilir. Tam sürüm özellikleri, geliştiriciden satın alınan lisans koduyla açılır. Lisans kodu
+   kişiseldir: alıcının adına düzenlenir ve yalnız alıcının kendi bilgisayarlarında kullanılabilir.
+
+2. Kısıtlamalar. Şunları yapamazsınız:
+   a) Yazılımı ya da lisans kodunu kopyalamak, dağıtmak, yayımlamak, kiralamak, satmak ya da alt lisans vermek
+      (1. maddedeki kurulum dışında);
+   b) Yazılımı değiştirmek, çevirmek, kaynak koda dönüştürmek, tersine mühendislik yapmak ya da ondan türev eser
+      oluşturmak (yürürlükteki yasanın bu kısıtlamaya karşın açıkça izin verdiği durumlar dışında);
+   c) lisans denetimini ya da Yazılımın herhangi bir korumasını kaldırmak, devre dışı bırakmak ya da atlatmak;
+   d) telif hakkı ya da lisans bildirimlerini kaldırmak veya değiştirmek.
+
+3. Mülkiyet. Yazılım satılmaz, lisanslanır. Burada açıkça verilmeyen bütün haklar geliştiricide kalır.
+
+4. Üçüncü taraf bileşenler. Yazılım, kendi lisanslarına tabi açık kaynak bileşenler içerir; bunlar
+   THIRD_PARTY_NOTICES.txt dosyasında listelenmiştir. Bu sözleşme o lisanslardan doğan haklarınızı kısıtlamaz.
+
+5. Gizlilik. PRIVACY.md: https://github.com/casapiedragumusluk-sys/kamera-kilit/blob/main/PRIVACY.md
+
+6. Sorumluluğunuz. Yazılım, bilgisayarınızı kullanan kişilerin fotoğrafını ve videosunu çeker. Yazılımı yaşadığınız
+   yerin yasalarına uygun kullanmak sizin sorumluluğunuzdadır.
+
+7. Garanti yoktur. Yazılım "olduğu gibi" sunulur; belirli bir amaca uygunluk dahil, açık ya da örtülü hiçbir garanti
+   verilmez. Yazılım bir bilgisayarın ya da verilerinin güvende olduğunu garanti etmez.
+
+8. Sorumluluğun sınırı. Yasanın izin verdiği ölçüde geliştirici, Yazılımın kullanılmasından ya da
+   kullanılamamasından doğan zararlardan sorumlu değildir. Sorumluluğun kaldırılamadığı durumlarda sorumluluk,
+   lisans için ödediğiniz bedelle sınırlıdır. Tüketici mevzuatının size tanıdığı haklar bu sözleşmeyle kısıtlanamaz.
+
+9. Sona erme. Sözleşmeye aykırı davranırsanız lisans kendiliğinden sona erer; Yazılımı kullanmayı bırakıp
+   silmeniz gerekir.
+
+10. Önceki sürümler. 1.4.0 dahil önceki sürümler MIT Lisansı ile yayımlanmıştır; o sürümlerin kopyaları için MIT
+    Lisansı geçerliliğini korur. Bu sözleşme 2.0.0 ve sonraki sürümler için geçerlidir.
+
+11. Uygulanacak hukuk. Bu sözleşmeye Türkiye Cumhuriyeti hukuku uygulanır.
