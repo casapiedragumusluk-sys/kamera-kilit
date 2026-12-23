@@ -3,7 +3,7 @@
 [Türkçe](README.tr.md) · **English**
 
 **Camera Lock for Windows.** While you are away from your computer, it keeps watch through the webcam. If someone else
-tries to use your PC, it takes their photo and a 3-second video and covers the screen with a lock screen that opens
+tries to use your PC, it takes their photo and a 10-second video and covers the screen with a lock screen that opens
 only with your own app password. It does not use the Windows lock (Win+L); the lock screen is the app itself.
 
 > The app is available in English and Turkish. On first launch it follows the Windows display language; you can change
@@ -23,7 +23,7 @@ high security protection and several users come with the **[full version](#full-
 *What protection sees while it is on. Red box: unauthorized, green box: authorized user.*
 
 ![Security events tab](docs/en/yakalananlar.png)
-*Security events: photo, date, reason, number of wrong passwords and a 3-second video.*
+*Security events: photo, date, reason, number of wrong passwords and a 10-second video.*
 
 ![Registered faces tab](docs/en/kayitli-yuzler.png)
 *Registered faces: the 32 photos used for recognition, blurred until the password is entered.*
@@ -43,7 +43,7 @@ The people in the images are drawings.
     camera is covered or the room is dark.
   - **High security mode** (full version, optional, in Settings): asks for the password on every
     keyboard/mouse use even when the camera sees you; this defeats spoofing with a photo.
-- **Event recording:** a photo, a video of the first 3 seconds (full version) and the "UNAUTHORIZED ACCESS" lock screen,
+- **Event recording:** a photo, a 10-second video, with sound if you allow the microphone (full version), and the "UNAUTHORIZED ACCESS" lock screen,
   which shows the live camera view and the recorded photo.
 - **Lock screen:** opens only with the app password. Entering the password also turns protection off.
 - **Task Manager:** disabled while protection is on (set up once with administrator permission, see below).
@@ -131,7 +131,7 @@ Important notes:
 
 ## Updating
 
-The app's top bar shows the version and whether it is up to date (e.g. **✓ Version 2.0.0 · up to date**). The
+The app's top bar shows the version and whether it is up to date (e.g. **✓ Version 2.1.0 · up to date**). The
 notification area icon also checks once a day and shows a Windows notification once when a new version is out.
 
 When a new version is available, the button becomes **⬆ Update**:
@@ -219,7 +219,7 @@ installed them, and asks whether your personal data should be deleted too.
 |---|:-:|:-:|
 | Face recognition, keyboard/mouse rule, lock screen | ✓ | ✓ |
 | Photo of the person and security events | ✓ | ✓ |
-| 3-second video | | ✓ |
+| 10-second video with sound | | ✓ |
 | Telegram alerts (photo and video to your phone) | | ✓ |
 | Alarm sound | | ✓ |
 | Automatic protection when the computer is idle | | ✓ |

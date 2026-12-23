@@ -3,7 +3,7 @@
 **Türkçe** · [English](README.md)
 
 Siz bilgisayarın başında değilken kamerayla bekleyen bir Windows koruması. Başka biri bilgisayarınızı kullanmaya
-kalkarsa fotoğrafını ve 3 saniyelik videosunu çeker, ekranı yalnız sizin uygulama şifrenizle açılan bir kilit ekranıyla
+kalkarsa fotoğrafını ve 10 saniyelik videosunu çeker, ekranı yalnız sizin uygulama şifrenizle açılan bir kilit ekranıyla
 kapatır. Windows kilidi (Win+L) kullanılmaz; kilit ekranı uygulamanın kendisidir.
 
 > Uygulama Türkçe ve İngilizce kullanılabilir. İlk açılışta Windows'un diline göre açılır; **Ayarlar → Dil / Language**
@@ -23,7 +23,7 @@ yüksek güvenlik modu ve birden çok kullanıcı **[tam sürümle](#tam-sürüm
 *Koruma açıkken korumanın gördüğü. Kırmızı kutu yetkisiz, yeşil kutu yetkili kullanıcı.*
 
 ![Güvenlik olayları sekmesi](docs/yakalananlar.png)
-*Güvenlik olayları: fotoğraf, tarih, neden, yanlış şifre sayısı ve 3 saniyelik video.*
+*Güvenlik olayları: fotoğraf, tarih, neden, yanlış şifre sayısı ve 10 saniyelik video.*
 
 ![Kayıtlı yüzler sekmesi](docs/kayitli-yuzler.png)
 *Kayıtlı yüzler: tanımada kullanılan 32 fotoğraf, şifre girilene kadar bulanık.*
@@ -41,7 +41,7 @@ Görsellerdeki kişiler çizimdir.
   - Siz kamerada görünmezken fiziksel klavye ya da fare kullanılırsa kilitler. Kamera kapatılsa ya da oda karanlık olsa da çalışır.
   - **Yüksek güvenlik modu** (tam sürüm, Ayarlar, isteğe bağlı): kamera sizi görse de her klavye/fare kullanımında şifre ister; fotoğrafla
     aldatmayı kapatır.
-- **Olay kaydı:** Fotoğraf, ilk 3 saniyenin videosu (tam sürüm) ve "YETKİSİZ ERİŞİM" kilit ekranı. Kilit ekranında canlı kamera görüntüsü ve kayıt fotoğrafı görünür.
+- **Olay kaydı:** Fotoğraf, 10 saniyelik video (mikrofona izin verirseniz sesli; tam sürüm) ve "YETKİSİZ ERİŞİM" kilit ekranı. Kilit ekranında canlı kamera görüntüsü ve kayıt fotoğrafı görünür.
 - **Kilit ekranı:** Yalnız uygulama şifresiyle açılır. Şifre girilince koruma da kapanır.
 - **Görev Yöneticisi:** Koruma açıkken kapalıdır (bir kerelik yönetici izniyle kurulur, aşağıda).
 - **Bildirim alanı simgesi:**
@@ -120,7 +120,7 @@ Gerekenler: Windows 10 / 11 (64 bit) ve bir web kamerası.
 
 ## Güncelleme
 
-Uygulamanın üst çubuğunda sürüm ve güncel olup olmadığı yazar (ör. **✓ Sürüm 2.0.0 · güncel**). Bildirim alanı simgesi de günde
+Uygulamanın üst çubuğunda sürüm ve güncel olup olmadığı yazar (ör. **✓ Sürüm 2.1.0 · güncel**). Bildirim alanı simgesi de günde
 bir kez bakar ve yeni sürüm çıkınca bir kez Windows bildirimi gösterir.
 
 Yeni sürüm varsa düğme **⬆ Güncelle** olur:
@@ -199,7 +199,7 @@ silinip silinmeyeceğini sorar.
 |---|:-:|:-:|
 | Yüz tanıma, klavye/fare kuralı, kilit ekranı | ✓ | ✓ |
 | Kişinin fotoğrafı ve güvenlik olayları | ✓ | ✓ |
-| 3 saniyelik video | | ✓ |
+| 10 saniyelik sesli video | | ✓ |
 | Telegram bildirimi (fotoğraf ve video telefonunuza) | | ✓ |
 | Sesli alarm | | ✓ |
 | Bilgisayar boştayken otomatik koruma | | ✓ |

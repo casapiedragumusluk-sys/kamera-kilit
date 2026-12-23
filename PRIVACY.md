@@ -16,8 +16,9 @@ Kamera Kilidi is a camera-based PC guard for Windows. This policy explains what 
 | Data | Why | Where |
 |---|---|---|
 | Camera images | To recognize the registered users and detect other faces while protection is on. Processed in memory on your computer; no image is sent anywhere for recognition. | Not stored, except the items below |
+| Microphone sound (optional, asked first) | To add sound to the 10-second video of a security event. The microphone is on only while that video is being recorded. | In the video, on your computer |
 | Registered face photos | The faces the app recognizes as authorized | On your computer, encrypted with Windows DPAPI (readable only by your Windows account) |
-| Security events | When someone else uses the computer: a photo, a 3-second video, the time and the reason | On your computer, in a folder the app protects against deletion |
+| Security events | When someone else uses the computer: a photo, a 10-second video (with sound if you allowed the microphone), the time and the reason | On your computer, in a folder the app protects against deletion |
 | App password | To unlock the app and the lock screen | Only a salted PBKDF2 hash, on your computer |
 | Settings and logs | Your preferences and a technical log | On your computer |
 | Telegram bot token and chat ID (optional) | To send you alerts | On your computer |
@@ -27,7 +28,7 @@ The Microsoft Store version keeps these files in the app's own storage folder. W
 
 ## Data sent to others
 
-- **Telegram (optional, off by default):** If you enter your own bot token and chat ID, the app sends security alerts to that chat through the Telegram Bot API. An alert can include the photo and the 3-second video of the person at your computer, and the time. The app also sends your test messages, and the one-time verification codes it uses when you reset your password. Telegram's own privacy policy applies to these messages. Remove the token in Settings to stop them.
+- **Telegram (optional, off by default):** If you enter your own bot token and chat ID, the app sends security alerts to that chat through the Telegram Bot API. An alert can include the photo and the 10-second video (with sound if you allowed the microphone) of the person at your computer, and the time. The app also sends your test messages, and the one-time verification codes it uses when you reset your password. Telegram's own privacy policy applies to these messages. Remove the token in Settings to stop them.
 - **Update check (GitHub version only):** The GitHub version asks GitHub's public API (api.github.com) whether a new version exists. It sends no personal data; GitHub sees an ordinary web request. The Microsoft Store version does not do this; the Store updates it.
 
 The app does not sell, share or send data to the developer or anyone else.
@@ -38,7 +39,7 @@ The payment is processed by Shopier under its own privacy policy; the developer 
 
 ## People recorded by the app
 
-The app takes photos and videos of people who use your computer while protection is on, and they may not be you. You are responsible for using it in line with the laws where you live (for example GDPR or the Turkish KVKK). Depending on where you are, this may include telling people who might use the computer that a camera guard is active.
+The app takes photos and videos of people who use your computer while protection is on, and they may not be you. If you allow the microphone, the video also records what is said near the computer; recording conversations without consent is a crime in some countries. You can turn sound off in Settings. You are responsible for using it in line with the laws where you live (for example GDPR or the Turkish KVKK). Depending on where you are, this may include telling people who might use the computer that a camera guard is active.
 
 ## Children
 
@@ -72,8 +73,9 @@ Kamera Kilidi, Windows için kamerayla çalışan bir bilgisayar koruma uygulama
 | Veri | Amaç | Yer |
 |---|---|---|
 | Kamera görüntüsü | Koruma açıkken kayıtlı kullanıcıları tanımak ve başka yüzleri fark etmek. Bilgisayarınızın belleğinde işlenir; tanıma için hiçbir yere gönderilmez. | Aşağıdakiler dışında saklanmaz |
+| Mikrofon sesi (isteğe bağlı, önce sorulur) | Güvenlik olayının 10 saniyelik videosuna ses eklemek. Mikrofon yalnız bu video çekilirken açılır. | Videonun içinde, bilgisayarınızda |
 | Kayıtlı yüz fotoğrafları | Uygulamanın yetkili saydığı yüzler | Bilgisayarınızda, Windows DPAPI ile şifreli (yalnız Windows hesabınız okuyabilir) |
-| Güvenlik olayları | Bilgisayarı başkası kullandığında: fotoğraf, 3 saniyelik video, zaman ve neden | Bilgisayarınızda, uygulamanın silinmeye karşı koruduğu klasörde |
+| Güvenlik olayları | Bilgisayarı başkası kullandığında: fotoğraf, 10 saniyelik video (mikrofona izin verdiyseniz sesli), zaman ve neden | Bilgisayarınızda, uygulamanın silinmeye karşı koruduğu klasörde |
 | Uygulama şifresi | Uygulamayı ve kilit ekranını açmak | Yalnız tuzlanmış PBKDF2 özeti, bilgisayarınızda |
 | Ayarlar ve kayıt dosyası | Tercihleriniz ve teknik kayıt | Bilgisayarınızda |
 | Telegram bot anahtarı ve sohbet kimliği (isteğe bağlı) | Size bildirim göndermek | Bilgisayarınızda |
@@ -83,7 +85,7 @@ Microsoft Store sürümü bu dosyaları uygulamanın kendi depolama klasöründe
 
 ## Başkalarına gönderilen veriler
 
-- **Telegram (isteğe bağlı, başlangıçta kapalı):** Kendi bot anahtarınızı ve sohbet kimliğinizi girerseniz uygulama güvenlik bildirimlerini Telegram Bot API üzerinden o sohbete gönderir. Bildirimde bilgisayarınızın başındaki kişinin fotoğrafı, 3 saniyelik videosu ve zaman bulunabilir. Uygulama ayrıca test mesajlarınızı ve şifrenizi yenilerken kullandığı tek kullanımlık doğrulama kodlarını gönderir. Bu mesajlara Telegram'ın kendi gizlilik politikası uygulanır. Göndermeyi durdurmak için anahtarı Ayarlar'dan kaldırın.
+- **Telegram (isteğe bağlı, başlangıçta kapalı):** Kendi bot anahtarınızı ve sohbet kimliğinizi girerseniz uygulama güvenlik bildirimlerini Telegram Bot API üzerinden o sohbete gönderir. Bildirimde bilgisayarınızın başındaki kişinin fotoğrafı, 10 saniyelik videosu (mikrofona izin verdiyseniz sesli) ve zaman bulunabilir. Uygulama ayrıca test mesajlarınızı ve şifrenizi yenilerken kullandığı tek kullanımlık doğrulama kodlarını gönderir. Bu mesajlara Telegram'ın kendi gizlilik politikası uygulanır. Göndermeyi durdurmak için anahtarı Ayarlar'dan kaldırın.
 - **Güncelleme denetimi (yalnız GitHub sürümü):** GitHub sürümü yeni sürüm olup olmadığını GitHub'ın herkese açık API'sine (api.github.com) sorar. Kişisel veri göndermez; GitHub sıradan bir web isteği görür. Microsoft Store sürümü bunu yapmaz; onu Store günceller.
 
 Uygulama verileri satmaz, geliştiriciyle ya da başka biriyle paylaşmaz.
@@ -94,7 +96,7 @@ Uygulama verileri satmaz, geliştiriciyle ya da başka biriyle paylaşmaz.
 
 ## Uygulamanın kaydettiği kişiler
 
-Uygulama, koruma açıkken bilgisayarınızı kullanan kişilerin fotoğrafını ve videosunu çeker; bu kişiler siz olmayabilirsiniz. Uygulamayı yaşadığınız yerin yasalarına (örneğin KVKK ya da GDPR) uygun kullanmak sizin sorumluluğunuzdadır. Bulunduğunuz yere göre bu, bilgisayarı kullanabilecek kişilere kamera korumasının açık olduğunu bildirmeyi de kapsayabilir.
+Uygulama, koruma açıkken bilgisayarınızı kullanan kişilerin fotoğrafını ve videosunu çeker; bu kişiler siz olmayabilirsiniz. Mikrofona izin verirseniz video, bilgisayarın yakınında konuşulanları da kaydeder; konuşmaları izinsiz kaydetmek bazı ülkelerde suçtur. Sesi Ayarlar'dan kapatabilirsiniz. Uygulamayı yaşadığınız yerin yasalarına (örneğin KVKK ya da GDPR) uygun kullanmak sizin sorumluluğunuzdadır. Bulunduğunuz yere göre bu, bilgisayarı kullanabilecek kişilere kamera korumasının açık olduğunu bildirmeyi de kapsayabilir.
 
 ## Çocuklar
 
